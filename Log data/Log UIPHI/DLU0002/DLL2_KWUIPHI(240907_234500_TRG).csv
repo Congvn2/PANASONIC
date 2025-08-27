@@ -1,0 +1,9 @@
+Date,Time,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16
+,,Main station 1 KW,Main station 1 vol RS,Main station 1 vol ST,Main station 1 vol TR,Main station 1 cur R,Main station 1 cur S,Main station 1 cur T,Main station 1 PF,Main station 3 KW,Main station 3 vol RS,Main station 3 vol ST,Main station 3 vol TR,Main station 3 cur R,Main station 3 cur S,Main station 3 cur T,Main station 3 PF
+,,COM2 [Unit No.2],COM2 [Unit No.2],COM2 [Unit No.2],COM2 [Unit No.2],COM2 [Unit No.2],COM2 [Unit No.2],COM2 [Unit No.2],COM2 [Unit No.2],COM2 [Unit No.3],COM2 [Unit No.3],COM2 [Unit No.3],COM2 [Unit No.3],COM2 [Unit No.3],COM2 [Unit No.3],COM2 [Unit No.3],COM2 [Unit No.3]
+,,DT146,DT270,DT272,DT274,DT278,DT280,DT282,DT197,DT146,DT270,DT272,DT274,DT278,DT280,DT282,DT197
+,,MOMENT,MOMENT,MOMENT,MOMENT,MOMENT,MOMENT,MOMENT,MOMENT,MOMENT,MOMENT,MOMENT,MOMENT,MOMENT,MOMENT,MOMENT,MOMENT
+,,US32 -> FLT,US32 -> FLT,US32 -> FLT,US32 -> FLT,US32 -> FLT,US32 -> FLT,US32 -> FLT,S16 -> FLT,US32 -> FLT,US32 -> FLT,US32 -> FLT,US32 -> FLT,US32 -> FLT,US32 -> FLT,US32 -> FLT,S16 -> FLT
+,,kW,V,V,V,A,A,A,,kW,V,V,V,A,A,A,
+2024/09/07,23:45:00,34.91,398.92,398.78,399.75,45.18,68.15,40.72,0.98,8.89,403.44,403.14,404.20,30.12,29.30,29.21,0.43
+2024/09/08,00:00:00,26.16,395.61,395.47,396.37,36.52,43.53,36.38,0.99,8.44,400.05,399.80,400.78,27.87,27.34,27.17,0.44

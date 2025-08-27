@@ -1,0 +1,8 @@
+Date,Time,1,2,3,4,5,6,7,8,9,10
+,,Main station 1,Main station 3,Compressor No.5,Compressor No.6,Compressor No.7,Chiller No.2,Cooling water pump 3-4,Chiller No.1,Chiller No.2,Cooling water pump 1-2
+,,COM2 [Unit No.2],COM2 [Unit No.3],COM2 [Unit No.4],COM2 [Unit No.4],COM2 [Unit No.4],COM2 [Unit No.4],COM2 [Unit No.5],COM2 [Unit No.6],COM2 [Unit No.6],COM2 [Unit No.6]
+,,DT325,DT325,DT112,DT5112,DT10112,DT15112,DT100,DT112,DT5112,DT10112
+,,MOMENT,MOMENT,MOMENT,MOMENT,MOMENT,MOMENT,MOMENT,MOMENT,MOMENT,MOMENT
+,,US32 -> FLT,US32 -> FLT,US32 -> FLT,US32 -> FLT,US32 -> FLT,US32 -> FLT,US32 -> FLT,US32 -> FLT,US32 -> FLT,US32 -> FLT
+,,kWh,kWh,kWh,kWh,kWh,kWh,kWh,kWh,kWh,kWh
+2024/06/08,13:45:00,8160579.64,4296818.32,574472.85,524679.90,522121.79,247156.84,115954.69,368712.39,416191.27,239607.51
